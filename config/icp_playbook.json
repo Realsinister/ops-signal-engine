@@ -1,0 +1,104 @@
+{
+  "engine": {
+    "name": "ops-signal-engine",
+    "version": "0.5.0",
+    "operator": "Yash Gupta",
+    "github": "https://github.com/Realsinister"
+  },
+  "pipeline_targets": {
+    "daily_limit": 20,
+    "track_a_ratio": 0.60,
+    "track_b_ratio": 0.40,
+    "followup_1_days": 4,
+    "followup_2_days": 9
+  },
+  "geography": {
+    "priority_dach": [
+      "germany", "deutschland", "berlin", "munich", "münchen", "hamburg",
+      "frankfurt", "stuttgart", "cologne", "köln", "düsseldorf", "erlangen",
+      "nuremberg", "nürnberg", "leipzig", "karlsruhe", "aachen",
+      "switzerland", "schweiz", "zurich", "zürich", "basel", "geneva", "lausanne", "zug",
+      "austria", "österreich", "vienna", "wien", "graz", "linz", "dach"
+    ],
+    "eu_remote": [
+      "europe", "european", "eu", "emea", "remote", "netherlands", "amsterdam",
+      "rotterdam", "utrecht", "eindhoven", "delft", "uk", "london", "cambridge",
+      "france", "paris", "sweden", "stockholm", "denmark", "copenhagen",
+      "norway", "oslo", "finland", "helsinki", "spain", "barcelona", "madrid",
+      "ireland", "dublin", "belgium", "brussels", "estonia", "tallinn"
+    ],
+    "exclude_regions": [
+      "us only", "usa only", "united states only", "us citizens only",
+      "sf bay area only", "nyc only"
+    ]
+  },
+  "tracks": {
+    "TRACK_A": {
+      "label": "Energy, Industrial & ClimateTech Systems",
+      "keywords": {
+        "solar": 3.5, "photovoltaic": 3.5, "pv": 2.5, "wind": 3.0,
+        "bess": 4.0, "battery": 3.0, "energy storage": 3.5, "grid": 3.5,
+        "renewable": 3.5, "climatetech": 4.0, "climate tech": 4.0, "cleantech": 4.0,
+        "energytech": 4.0, "energy": 2.5, "decarbonization": 3.5,
+        "carbon": 3.0, "lca": 4.0, "life cycle assessment": 4.0, "esg": 3.0,
+        "cbam": 4.0, "csrd": 3.5, "epd": 3.5, "hydrogen": 3.0,
+        "vpp": 3.5, "smart meter": 3.0, "ev charging": 3.0, "heat pump": 3.0,
+        "epc": 3.0, "lcoe": 3.5, "industrial": 2.2, "manufacturing": 2.2,
+        "supply chain": 2.8, "logistics": 2.5, "energie": 3.0, "speicher": 3.0
+      }
+    },
+    "TRACK_B": {
+      "label": "Applied AI Workflows, Document Ops & B2B Automation",
+      "keywords": {
+        "ai agent": 4.0, "ai agents": 4.0, "agentic": 4.0, "multi-agent": 4.0,
+        "rag": 4.0, "retrieval": 3.0, "vector": 2.5, "llm": 3.5,
+        "generative ai": 3.5, "automation": 3.5, "workflow": 3.2, "n8n": 4.0,
+        "fastapi": 4.0, "python": 2.5, "postgresql": 2.5, "postgres": 2.5,
+        "etl": 3.0, "data pipeline": 3.5, "unstructured": 3.5, "document": 2.8,
+        "pdf": 2.8, "extraction": 2.8, "forward deployed": 4.0, "solutions engineer": 3.5,
+        "ai operations": 4.0, "ai ops": 4.0, "llmops": 4.0, "mcp": 3.8,
+        "orchestration": 3.2, "api integration": 3.0, "saas": 1.5, "b2b": 1.8,
+        "ki-agent": 4.0, "automatisierung": 3.5
+      }
+    }
+  },
+  "growth_stage_boost": [
+    "pre-seed", "preseed", "seed", "seed round", "seed funding", "series a",
+    "yc", "y combinator", "antler", "ewor", "cdtm", "unternehmertum",
+    "founding", "early-stage", "raises €", "raises $", "secures €", "sichert sich"
+  ],
+  "enterprise_exclude": [
+    "accenture", "deloitte", "pwc", "kpmg", "mckinsey", "bcg", "bain",
+    "recruiting agency", "staffing", "headhunter", "personalberatung", "hays", "randstad"
+  ],
+  "capability_chunks": [
+    {
+      "id": "epc_decision_engine",
+      "track": "BOTH",
+      "title": "EPC Solar Engine v0.5.0 (Vectorized Physics + Scope 3 Decision Platform)",
+      "text": "Full-stack Python FastAPI PyArrow React platform evaluating 21,000+ hardware datasheets with L3-cache-tiled 8,760-hour simulation, BESS LCOS modeling, CBAM compliance, and Positive-NPV financial sieving (-60% manual workflow friction).",
+      "value_hook": "Automated technical datasheet & compliance evaluation pipelines (-60% manual engineering effort)."
+    },
+    {
+      "id": "doc2schema_extraction",
+      "track": "TRACK_B",
+      "title": "Deterministic Document-to-SQL & Guardrail Pipelines",
+      "text": "Async multi-agent ingestion turning messy multi-page vendor PDFs, BOMs, RFQs, and regulatory notices into validated PostgreSQL schemas with Pydantic v2 guardrails and page-level provenance citations.",
+      "value_hook": "Zero-hallucination PDF/RFQ-to-SQL extraction with deterministic Pydantic business-rule guardrails."
+    },
+    {
+      "id": "grid_time_series_ops",
+      "track": "TRACK_A",
+      "title": "High-Throughput Time-Series & Tariff Optimization",
+      "text": "Techno-economic time-series simulation across 200+ turbine/storage assets and 80+ European cities modeling Duck-Curve TOU arbitrage, inverter clipping recovery, hydrogen feed-in, and K-Means weather regimes.",
+      "value_hook": "8,760-hour chronological energy asset & dynamic TOU tariff optimization in vectorized NumPy."
+    },
+    {
+      "id": "b2b_supply_chain_workflows",
+      "track": "BOTH",
+      "title": "B2B Hardware Supply-Chain & Operations Automation",
+      "text": "Operational workflow automation bridging hardware distribution inventory databases, ERP/CRM handoffs, and customer engineering teams with human-in-the-loop approval gates (-20% operational escalations).",
+      "value_hook": "Stateful B2B order/RFQ triage workflows with Postgres checks and human-in-the-loop circuit breakers."
+    }
+  ]
+}

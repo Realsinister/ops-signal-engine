@@ -1,0 +1,9 @@
+[project]
+name = "ops-signal-engine"
+version = "0.5.0"
+description = "Autonomous B2B Market, Funding & Expansion Signal Intelligence Engine (v0.5.0)"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

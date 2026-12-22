@@ -1,0 +1,21 @@
+# Local CRM & lead data (never commit live account lists to public GitHub)
+data/
+*.csv
+*.db
+*.sqlite
+daily_signals_*.md
+
+# Environment & secrets
+.env
+.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+dist/
+build/
+*.egg-info/
